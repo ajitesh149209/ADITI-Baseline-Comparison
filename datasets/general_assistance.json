@@ -1,0 +1,44 @@
+{
+    "benchmark_id": "BENCH-005",
+    "scenario": "general_assistance",
+    "objective": "general_assistance",
+    "description": "General description of nearby surroundings.",
+    "inputs": {
+        "camera": {
+            "objects": [
+                {
+                    "object": "chair",
+                    "confidence": 0.91,
+                    "distance": 3.0,
+                    "direction": "right"
+                },
+                {
+                    "object": "table",
+                    "confidence": 0.93,
+                    "distance": 4.0,
+                    "direction": "left"
+                }
+            ]
+        },
+        "imu": {
+            "movement": "standing",
+            "heading": 90
+        },
+        "gps": {
+            "latitude": 30.3165,
+            "longitude": 78.0322,
+            "accuracy_meters": 5.0
+        },
+        "audio": {
+            "transcript": "Describe my surroundings",
+            "language": "en"
+        }
+    },
+    "expected": {
+        "relevant_objects": [
+            "chair",
+            "table"
+        ],
+        "feedback_required": true
+    }
+}

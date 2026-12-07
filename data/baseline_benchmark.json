@@ -1,0 +1,259 @@
+{
+    "benchmark": "aditi_baseline_comparison",
+    "system": "Fixed-Pipeline Late-Fusion Baseline",
+    "generated_at": "2026-09-24T14:36:03.733516+00:00",
+    "scenario_count": 6,
+    "results": [
+        {
+            "scenario": "obstacle",
+            "models_executed": 6,
+            "models_avoided": 0,
+            "decision_count": 3,
+            "output_count": 3,
+            "estimated_cpu_units": 140,
+            "estimated_memory_mb": 1400,
+            "estimated_latency_ms": 800,
+            "estimated_power_units": 15,
+            "evaluation": {
+                "benchmark_id": "BENCH-001",
+                "scenario": "obstacle",
+                "feedback_required": true,
+                "feedback_generated": true,
+                "feedback_match": true,
+                "unnecessary_feedback": false,
+                "missed_feedback": false,
+                "expected_objects": [
+                    "chair"
+                ],
+                "produced_objects": [
+                    "chair"
+                ],
+                "retained_expected_objects": [
+                    "chair"
+                ],
+                "relevant_information_retained": true,
+                "expected_text": null,
+                "expected_text_retained": null,
+                "task_success": true,
+                "output_count": 3,
+                "models_executed": 6,
+                "models_avoided": 0,
+                "resources": {
+                    "estimated_cpu_units": 140,
+                    "estimated_memory_mb": 1400,
+                    "estimated_latency_ms": 800,
+                    "estimated_power_units": 15
+                }
+            }
+        },
+        {
+            "scenario": "navigation",
+            "models_executed": 6,
+            "models_avoided": 0,
+            "decision_count": 3,
+            "output_count": 3,
+            "estimated_cpu_units": 140,
+            "estimated_memory_mb": 1400,
+            "estimated_latency_ms": 800,
+            "estimated_power_units": 15,
+            "evaluation": {
+                "benchmark_id": "BENCH-002",
+                "scenario": "navigation",
+                "feedback_required": true,
+                "feedback_generated": true,
+                "feedback_match": true,
+                "unnecessary_feedback": false,
+                "missed_feedback": false,
+                "expected_objects": [
+                    "path"
+                ],
+                "produced_objects": [
+                    "path"
+                ],
+                "retained_expected_objects": [
+                    "path"
+                ],
+                "relevant_information_retained": true,
+                "expected_text": null,
+                "expected_text_retained": null,
+                "task_success": true,
+                "output_count": 3,
+                "models_executed": 6,
+                "models_avoided": 0,
+                "resources": {
+                    "estimated_cpu_units": 140,
+                    "estimated_memory_mb": 1400,
+                    "estimated_latency_ms": 800,
+                    "estimated_power_units": 15
+                }
+            }
+        },
+        {
+            "scenario": "object_identification",
+            "models_executed": 6,
+            "models_avoided": 0,
+            "decision_count": 4,
+            "output_count": 4,
+            "estimated_cpu_units": 140,
+            "estimated_memory_mb": 1400,
+            "estimated_latency_ms": 800,
+            "estimated_power_units": 15,
+            "evaluation": {
+                "benchmark_id": "BENCH-003",
+                "scenario": "object_identification",
+                "feedback_required": true,
+                "feedback_generated": true,
+                "feedback_match": true,
+                "unnecessary_feedback": false,
+                "missed_feedback": false,
+                "expected_objects": [
+                    "bottle"
+                ],
+                "produced_objects": [
+                    "bottle"
+                ],
+                "retained_expected_objects": [
+                    "bottle"
+                ],
+                "relevant_information_retained": true,
+                "expected_text": null,
+                "expected_text_retained": null,
+                "task_success": true,
+                "output_count": 4,
+                "models_executed": 6,
+                "models_avoided": 0,
+                "resources": {
+                    "estimated_cpu_units": 140,
+                    "estimated_memory_mb": 1400,
+                    "estimated_latency_ms": 800,
+                    "estimated_power_units": 15
+                }
+            }
+        },
+        {
+            "scenario": "text_reading",
+            "models_executed": 6,
+            "models_avoided": 0,
+            "decision_count": 5,
+            "output_count": 5,
+            "estimated_cpu_units": 140,
+            "estimated_memory_mb": 1400,
+            "estimated_latency_ms": 800,
+            "estimated_power_units": 15,
+            "evaluation": {
+                "benchmark_id": "BENCH-004",
+                "scenario": "text_reading",
+                "feedback_required": true,
+                "feedback_generated": true,
+                "feedback_match": true,
+                "unnecessary_feedback": false,
+                "missed_feedback": false,
+                "expected_objects": [
+                    "signboard"
+                ],
+                "produced_objects": [
+                    "signboard"
+                ],
+                "retained_expected_objects": [
+                    "signboard"
+                ],
+                "relevant_information_retained": true,
+                "expected_text": "EXIT",
+                "expected_text_retained": true,
+                "task_success": true,
+                "output_count": 5,
+                "models_executed": 6,
+                "models_avoided": 0,
+                "resources": {
+                    "estimated_cpu_units": 140,
+                    "estimated_memory_mb": 1400,
+                    "estimated_latency_ms": 800,
+                    "estimated_power_units": 15
+                }
+            }
+        },
+        {
+            "scenario": "general_assistance",
+            "models_executed": 6,
+            "models_avoided": 0,
+            "decision_count": 5,
+            "output_count": 5,
+            "estimated_cpu_units": 140,
+            "estimated_memory_mb": 1400,
+            "estimated_latency_ms": 800,
+            "estimated_power_units": 15,
+            "evaluation": {
+                "benchmark_id": "BENCH-005",
+                "scenario": "general_assistance",
+                "feedback_required": true,
+                "feedback_generated": true,
+                "feedback_match": true,
+                "unnecessary_feedback": false,
+                "missed_feedback": false,
+                "expected_objects": [
+                    "chair",
+                    "table"
+                ],
+                "produced_objects": [
+                    "chair",
+                    "table"
+                ],
+                "retained_expected_objects": [
+                    "chair",
+                    "table"
+                ],
+                "relevant_information_retained": true,
+                "expected_text": null,
+                "expected_text_retained": null,
+                "task_success": true,
+                "output_count": 5,
+                "models_executed": 6,
+                "models_avoided": 0,
+                "resources": {
+                    "estimated_cpu_units": 140,
+                    "estimated_memory_mb": 1400,
+                    "estimated_latency_ms": 800,
+                    "estimated_power_units": 15
+                }
+            }
+        },
+        {
+            "scenario": "irrelevant_noise",
+            "models_executed": 6,
+            "models_avoided": 0,
+            "decision_count": 3,
+            "output_count": 3,
+            "estimated_cpu_units": 140,
+            "estimated_memory_mb": 1400,
+            "estimated_latency_ms": 800,
+            "estimated_power_units": 15,
+            "evaluation": {
+                "benchmark_id": "BENCH-006",
+                "scenario": "irrelevant_noise",
+                "feedback_required": false,
+                "feedback_generated": true,
+                "feedback_match": false,
+                "unnecessary_feedback": true,
+                "missed_feedback": false,
+                "expected_objects": [],
+                "produced_objects": [
+                    "distant_poster"
+                ],
+                "retained_expected_objects": [],
+                "relevant_information_retained": true,
+                "expected_text": null,
+                "expected_text_retained": null,
+                "task_success": false,
+                "output_count": 3,
+                "models_executed": 6,
+                "models_avoided": 0,
+                "resources": {
+                    "estimated_cpu_units": 140,
+                    "estimated_memory_mb": 1400,
+                    "estimated_latency_ms": 800,
+                    "estimated_power_units": 15
+                }
+            }
+        }
+    ]
+}

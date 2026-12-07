@@ -1,0 +1,43 @@
+{
+    "object_detection": {
+        "cpu_units": 35,
+        "memory_mb": 350,
+        "latency_ms": 180,
+        "power_units": 4
+    },
+
+    "ocr": {
+        "cpu_units": 20,
+        "memory_mb": 200,
+        "latency_ms": 120,
+        "power_units": 2
+    },
+
+    "speech_recognition": {
+        "cpu_units": 25,
+        "memory_mb": 250,
+        "latency_ms": 150,
+        "power_units": 3
+    },
+
+    "text_to_speech": {
+        "cpu_units": 10,
+        "memory_mb": 100,
+        "latency_ms": 70,
+        "power_units": 1
+    },
+
+    "navigation": {
+        "cpu_units": 20,
+        "memory_mb": 200,
+        "latency_ms": 100,
+        "power_units": 2
+    },
+
+    "scene_description": {
+        "cpu_units": 30,
+        "memory_mb": 300,
+        "latency_ms": 180,
+        "power_units": 3
+    }
+}

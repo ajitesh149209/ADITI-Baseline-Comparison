@@ -1,0 +1,37 @@
+{
+    "benchmark_id": "BENCH-004",
+    "scenario": "text_reading",
+    "objective": "read_text",
+    "description": "Reading visible text from the environment.",
+    "inputs": {
+        "camera": {
+            "objects": [
+                {
+                    "object": "signboard",
+                    "confidence": 0.96,
+                    "distance": 1.5,
+                    "direction": "front",
+                    "text": "EXIT"
+                }
+            ]
+        },
+        "imu": {
+            "movement": "standing",
+            "heading": 90
+        },
+        "gps": {
+            "latitude": 30.3165,
+            "longitude": 78.0322,
+            "accuracy_meters": 5.0
+        },
+        "audio": {
+            "transcript": "Read the sign",
+            "language": "en"
+        }
+    },
+    "expected": {
+        "relevant_object": "signboard",
+        "expected_text": "EXIT",
+        "feedback_required": true
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "benchmark_id": "BENCH-007",
+    "scenario": "missing_gps",
+    "objective": "navigation",
+    "description": "Navigation scenario where GPS information is unavailable.",
+    "inputs": {
+        "camera": {
+            "objects": [
+                {
+                    "object": "path",
+                    "confidence": 0.93,
+                    "distance": 5.0,
+                    "direction": "front"
+                }
+            ]
+        },
+        "imu": {
+            "movement": "walking",
+            "heading": 90
+        },
+        "gps": {},
+        "audio": {
+            "transcript": "",
+            "language": "en"
+        }
+    },
+    "expected": {
+        "relevant_object": "path",
+        "feedback_required": true,
+        "missing_source": "gps"
+    }
+}

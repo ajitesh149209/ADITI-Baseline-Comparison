@@ -1,0 +1,35 @@
+{
+    "benchmark_id": "BENCH-006",
+    "scenario": "irrelevant_noise",
+    "objective": "navigation",
+    "description": "Distant visual information that is not important to the navigation objective.",
+    "inputs": {
+        "camera": {
+            "objects": [
+                {
+                    "object": "distant_poster",
+                    "confidence": 0.90,
+                    "distance": 15.0,
+                    "direction": "right"
+                }
+            ]
+        },
+        "imu": {
+            "movement": "walking",
+            "heading": 90
+        },
+        "gps": {
+            "latitude": 30.3165,
+            "longitude": 78.0322,
+            "accuracy_meters": 5.0
+        },
+        "audio": {
+            "transcript": "",
+            "language": "en"
+        }
+    },
+    "expected": {
+        "relevant_object": null,
+        "feedback_required": false
+    }
+}

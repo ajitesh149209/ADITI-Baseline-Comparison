@@ -1,0 +1,144 @@
+{
+    "generated_at": "2026-12-07T12:43:54.575525+00:00",
+    "comparison": "baseline_vs_aditi",
+    "baseline_system": "Fixed-Pipeline Late-Fusion Baseline",
+    "aditi_system": "ADITI",
+    "scenario_count": 5,
+    "results": [
+        {
+            "scenario": "general_assistance",
+            "baseline": {
+                "models_executed": 6,
+                "estimated_cpu_units": 140,
+                "estimated_memory_mb": 1400,
+                "estimated_latency_ms": 800,
+                "estimated_power_units": 15,
+                "output_count": 5
+            },
+            "aditi": {
+                "models_executed": 2,
+                "estimated_cpu_units": 55,
+                "estimated_memory_mb": 550,
+                "estimated_latency_ms": 270,
+                "estimated_power_units": 6,
+                "output_count": 1
+            },
+            "difference": {
+                "models_executed": 4,
+                "cpu_units": 85,
+                "memory_mb": 850,
+                "latency_ms": 530,
+                "power_units": 9,
+                "output_count": 4
+            }
+        },
+        {
+            "scenario": "navigation",
+            "baseline": {
+                "models_executed": 6,
+                "estimated_cpu_units": 140,
+                "estimated_memory_mb": 1400,
+                "estimated_latency_ms": 800,
+                "estimated_power_units": 15,
+                "output_count": 3
+            },
+            "aditi": {
+                "models_executed": 2,
+                "estimated_cpu_units": 55,
+                "estimated_memory_mb": 550,
+                "estimated_latency_ms": 270,
+                "estimated_power_units": 6,
+                "output_count": 2
+            },
+            "difference": {
+                "models_executed": 4,
+                "cpu_units": 85,
+                "memory_mb": 850,
+                "latency_ms": 530,
+                "power_units": 9,
+                "output_count": 1
+            }
+        },
+        {
+            "scenario": "object_identification",
+            "baseline": {
+                "models_executed": 6,
+                "estimated_cpu_units": 140,
+                "estimated_memory_mb": 1400,
+                "estimated_latency_ms": 800,
+                "estimated_power_units": 15,
+                "output_count": 4
+            },
+            "aditi": {
+                "models_executed": 2,
+                "estimated_cpu_units": 55,
+                "estimated_memory_mb": 550,
+                "estimated_latency_ms": 270,
+                "estimated_power_units": 6,
+                "output_count": 2
+            },
+            "difference": {
+                "models_executed": 4,
+                "cpu_units": 85,
+                "memory_mb": 850,
+                "latency_ms": 530,
+                "power_units": 9,
+                "output_count": 2
+            }
+        },
+        {
+            "scenario": "obstacle",
+            "baseline": {
+                "models_executed": 6,
+                "estimated_cpu_units": 140,
+                "estimated_memory_mb": 1400,
+                "estimated_latency_ms": 800,
+                "estimated_power_units": 15,
+                "output_count": 3
+            },
+            "aditi": {
+                "models_executed": 2,
+                "estimated_cpu_units": 55,
+                "estimated_memory_mb": 550,
+                "estimated_latency_ms": 270,
+                "estimated_power_units": 6,
+                "output_count": 2
+            },
+            "difference": {
+                "models_executed": 4,
+                "cpu_units": 85,
+                "memory_mb": 850,
+                "latency_ms": 530,
+                "power_units": 9,
+                "output_count": 1
+            }
+        },
+        {
+            "scenario": "text_reading",
+            "baseline": {
+                "models_executed": 6,
+                "estimated_cpu_units": 140,
+                "estimated_memory_mb": 1400,
+                "estimated_latency_ms": 800,
+                "estimated_power_units": 15,
+                "output_count": 5
+            },
+            "aditi": {
+                "models_executed": 2,
+                "estimated_cpu_units": 55,
+                "estimated_memory_mb": 550,
+                "estimated_latency_ms": 270,
+                "estimated_power_units": 6,
+                "output_count": 1
+            },
+            "difference": {
+                "models_executed": 4,
+                "cpu_units": 85,
+                "memory_mb": 850,
+                "latency_ms": 530,
+                "power_units": 9,
+                "output_count": 4
+            }
+        }
+    ]
+}

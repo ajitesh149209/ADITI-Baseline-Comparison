@@ -1,0 +1,35 @@
+{
+    "benchmark_id": "BENCH-003",
+    "scenario": "object_identification",
+    "objective": "object_identification",
+    "description": "Identification of a visible object.",
+    "inputs": {
+        "camera": {
+            "objects": [
+                {
+                    "object": "bottle",
+                    "confidence": 0.94,
+                    "distance": 2.0,
+                    "direction": "front"
+                }
+            ]
+        },
+        "imu": {
+            "movement": "standing",
+            "heading": 90
+        },
+        "gps": {
+            "latitude": 30.3165,
+            "longitude": 78.0322,
+            "accuracy_meters": 5.0
+        },
+        "audio": {
+            "transcript": "What is in front of me?",
+            "language": "en"
+        }
+    },
+    "expected": {
+        "relevant_object": "bottle",
+        "feedback_required": true
+    }
+}

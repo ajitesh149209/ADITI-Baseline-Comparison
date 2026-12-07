@@ -1,0 +1,41 @@
+{
+    "generated_at": "2026-12-07T12:43:54.575525+00:00",
+    "summary_available": true,
+    "comparison": "baseline_vs_aditi",
+    "scenario_count": 5,
+    "average": {
+        "models_executed": {
+            "baseline": 6.0,
+            "aditi": 2.0
+        },
+        "cpu_units": {
+            "baseline": 140.0,
+            "aditi": 55.0
+        },
+        "memory_mb": {
+            "baseline": 1400.0,
+            "aditi": 550.0
+        },
+        "latency_ms": {
+            "baseline": 800.0,
+            "aditi": 270.0
+        },
+        "power_units": {
+            "baseline": 15.0,
+            "aditi": 6.0
+        },
+        "output_count": {
+            "baseline": 4.0,
+            "aditi": 1.6
+        }
+    },
+    "reduction_percent": {
+        "models_executed": 66.67,
+        "cpu_units": 60.71,
+        "memory_mb": 60.71,
+        "latency_ms": 66.25,
+        "power_units": 60.0,
+        "output_count": 60.0
+    },
+    "note": "Resource values are model-estimated benchmark values, not physical hardware measurements."
+}

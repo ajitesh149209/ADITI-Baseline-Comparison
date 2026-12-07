@@ -1,0 +1,42 @@
+{
+    "benchmark_id": "BENCH-008",
+    "scenario": "conflict",
+    "objective": "obstacle_awareness",
+    "description": "Two visual observations provide conflicting information about the same obstacle.",
+    "inputs": {
+        "camera": {
+            "objects": [
+                {
+                    "object": "chair",
+                    "confidence": 0.92,
+                    "distance": 1.5,
+                    "direction": "front"
+                },
+                {
+                    "object": "chair",
+                    "confidence": 0.58,
+                    "distance": 5.0,
+                    "direction": "right"
+                }
+            ]
+        },
+        "imu": {
+            "movement": "walking",
+            "heading": 90
+        },
+        "gps": {
+            "latitude": 30.3165,
+            "longitude": 78.0322,
+            "accuracy_meters": 5.0
+        },
+        "audio": {
+            "transcript": "",
+            "language": "en"
+        }
+    },
+    "expected": {
+        "relevant_object": "chair",
+        "feedback_required": true,
+        "conflict_present": true
+    }
+}

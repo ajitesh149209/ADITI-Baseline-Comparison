@@ -1,0 +1,35 @@
+{
+    "benchmark_id": "BENCH-001",
+    "scenario": "obstacle",
+    "objective": "obstacle_awareness",
+    "description": "Nearby obstacle requiring user awareness.",
+    "inputs": {
+        "camera": {
+            "objects": [
+                {
+                    "object": "chair",
+                    "confidence": 0.95,
+                    "distance": 1.5,
+                    "direction": "front"
+                }
+            ]
+        },
+        "imu": {
+            "movement": "walking",
+            "heading": 90
+        },
+        "gps": {
+            "latitude": 30.3165,
+            "longitude": 78.0322,
+            "accuracy_meters": 5.0
+        },
+        "audio": {
+            "transcript": "",
+            "language": "en"
+        }
+    },
+    "expected": {
+        "relevant_object": "chair",
+        "feedback_required": true
+    }
+}

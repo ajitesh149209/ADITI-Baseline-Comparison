@@ -1,0 +1,1534 @@
+.counter {
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: var(--accent);
+  background: var(--accent-bg);
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+  margin-bottom: 24px;
+
+  &:hover {
+    border-color: var(--accent-border);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+.hero {
+  position: relative;
+
+  .base,
+  .framework,
+  .vite {
+    inset-inline: 0;
+    margin: 0 auto;
+  }
+
+  .base {
+    width: 170px;
+    position: relative;
+    z-index: 0;
+  }
+
+  .framework,
+  .vite {
+    position: absolute;
+  }
+
+  .framework {
+    z-index: 1;
+    top: 34px;
+    height: 28px;
+    transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg)
+      scale(1.4);
+  }
+
+  .vite {
+    z-index: 0;
+    top: 107px;
+    height: 26px;
+    width: auto;
+    transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg)
+      scale(0.8);
+  }
+}
+
+#center {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  place-content: center;
+  place-items: center;
+  flex-grow: 1;
+
+  @media (max-width: 1024px) {
+    padding: 32px 20px 24px;
+    gap: 18px;
+  }
+}
+
+#next-steps {
+  display: flex;
+  border-top: 1px solid var(--border);
+  text-align: left;
+
+  & > div {
+    flex: 1 1 0;
+    padding: 32px;
+    @media (max-width: 1024px) {
+      padding: 24px 20px;
+    }
+  }
+
+  .icon {
+    margin-bottom: 16px;
+    width: 22px;
+    height: 22px;
+  }
+
+  @media (max-width: 1024px) {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+#docs {
+  border-right: 1px solid var(--border);
+
+  @media (max-width: 1024px) {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+}
+
+#next-steps ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 8px;
+  margin: 32px 0 0;
+
+  .logo {
+    height: 18px;
+  }
+
+  a {
+    color: var(--text-h);
+    font-size: 16px;
+    border-radius: 6px;
+    background: var(--social-bg);
+    display: flex;
+    padding: 6px 12px;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    transition: box-shadow 0.3s;
+
+    &:hover {
+      box-shadow: var(--shadow);
+    }
+    .button-icon {
+      height: 18px;
+      width: 18px;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    margin-top: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    li {
+      flex: 1 1 calc(50% - 8px);
+    }
+
+    a {
+      width: 100%;
+      justify-content: center;
+      box-sizing: border-box;
+    }
+  }
+}
+
+#spacer {
+  height: 88px;
+  border-top: 1px solid var(--border);
+  @media (max-width: 1024px) {
+    height: 48px;
+  }
+}
+
+.ticks {
+  position: relative;
+  width: 100%;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    top: -4.5px;
+    border: 5px solid transparent;
+  }
+
+  &::before {
+    left: 0;
+    border-left-color: var(--border);
+  }
+  &::after {
+    right: 0;
+    border-right-color: var(--border);
+  }
+}
+
+
+/* =========================================================
+   B16.7 - Comparison Summary Cards
+   ========================================================= */
+
+.comparison-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 35px auto 50px;
+}
+
+
+/* Individual metric card */
+
+.summary-card {
+    position: relative;
+
+    padding: 24px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(27, 31, 43, 0.95),
+        rgba(18, 21, 30, 0.95)
+    );
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.22);
+
+    overflow: hidden;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* Accent line */
+
+.summary-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        #7c6cff,
+        #38bdf8
+    );
+}
+
+
+/* Hover effect */
+
+.summary-card:hover {
+    transform: translateY(-4px);
+
+    border-color: rgba(124, 108, 255, 0.35);
+
+    box-shadow:
+        0 14px 38px rgba(0, 0, 0, 0.3);
+}
+
+
+/* Metric title */
+
+.summary-card h3 {
+    margin: 0 0 22px;
+
+    color: #f4f6fb;
+
+    font-size: 1.05rem;
+    font-weight: 600;
+
+    text-align: left;
+}
+
+
+/* Baseline / ADITI values */
+
+.summary-values {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 12px;
+
+    margin-bottom: 20px;
+}
+
+
+/* Shared value boxes */
+
+.summary-values > div {
+    padding: 14px 12px;
+
+    background: rgba(255, 255, 255, 0.035);
+
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 10px;
+
+    text-align: center;
+}
+
+
+/* Labels */
+
+.summary-values span {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #9299aa;
+
+    font-size: 0.76rem;
+    font-weight: 600;
+
+    letter-spacing: 0.08em;
+
+    text-transform: uppercase;
+}
+
+
+/* Numbers */
+
+.summary-values strong {
+    display: block;
+
+    color: #ffffff;
+
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+
+/* ADITI value */
+
+.summary-values > div:last-child strong {
+    color: #7dd3fc;
+}
+
+
+/* Reduction indicator */
+
+.summary-reduction {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding-top: 15px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+
+    color: #9ca3af;
+
+    font-size: 0.86rem;
+}
+
+
+/* Reduction percentage */
+
+.summary-reduction strong {
+    padding: 5px 10px;
+
+    background: rgba(52, 211, 153, 0.1);
+
+    border: 1px solid rgba(52, 211, 153, 0.18);
+    border-radius: 20px;
+
+    color: #6ee7b7;
+
+    font-size: 0.9rem;
+}
+
+
+/* =========================================================
+   Tablet
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .comparison-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 16px;
+    }
+}
+
+
+/* =========================================================
+   Mobile
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .comparison-cards {
+        grid-template-columns: 1fr;
+
+        gap: 14px;
+
+        margin-top: 25px;
+    }
+
+    .summary-card {
+        padding: 20px;
+    }
+}
+
+/* =========================================================
+   B16.7 PART 3
+   Scenario-by-Scenario Comparison
+   ========================================================= */
+
+.scenario-comparison-section {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 55px auto 30px;
+}
+
+
+/* Section heading */
+
+.scenario-comparison-section > h2 {
+    margin-bottom: 8px;
+
+    color: #f4f6fb;
+
+    font-size: 1.65rem;
+    font-weight: 700;
+
+    text-align: center;
+}
+
+
+/* Section description */
+
+.scenario-comparison-section > p {
+    max-width: 720px;
+
+    margin: 0 auto 32px;
+
+    color: #9299aa;
+
+    line-height: 1.6;
+    text-align: center;
+}
+
+
+/* Scenario card container */
+
+.scenario-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+
+/* Individual scenario card */
+
+.scenario-card {
+    position: relative;
+
+    padding: 24px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(25, 29, 40, 0.96),
+            rgba(16, 19, 28, 0.96)
+        );
+
+    border:
+        1px solid rgba(255, 255, 255, 0.08);
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.2);
+
+    overflow: hidden;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* Scenario card top accent */
+
+.scenario-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 3px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #38bdf8,
+            #8b5cf6
+        );
+}
+
+
+/* Hover */
+
+.scenario-card:hover {
+    transform: translateY(-3px);
+
+    border-color:
+        rgba(56, 189, 248, 0.3);
+
+    box-shadow:
+        0 14px 36px rgba(0, 0, 0, 0.28);
+}
+
+
+/* Scenario name */
+
+.scenario-card h3 {
+    margin: 0 0 22px;
+
+    color: #ffffff;
+
+    font-size: 1.2rem;
+    font-weight: 650;
+
+    text-transform: capitalize;
+}
+
+
+/* Comparison metrics */
+
+.scenario-metrics {
+    display: flex;
+    flex-direction: column;
+
+    gap: 14px;
+}
+
+
+/* One metric */
+
+.scenario-metric {
+    padding: 15px;
+
+    background:
+        rgba(255, 255, 255, 0.03);
+
+    border:
+        1px solid rgba(255, 255, 255, 0.055);
+
+    border-radius: 10px;
+}
+
+
+/* Metric title */
+
+.scenario-metric h4 {
+    margin: 0 0 12px;
+
+    color: #aeb4c2;
+
+    font-size: 0.85rem;
+    font-weight: 600;
+
+    letter-spacing: 0.03em;
+}
+
+
+/* Baseline and ADITI row */
+
+.metric-comparison {
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 10px;
+}
+
+
+/* Baseline / ADITI boxes */
+
+.metric-comparison > div {
+    padding: 10px;
+
+    background:
+        rgba(255, 255, 255, 0.025);
+
+    border-radius: 8px;
+
+    text-align: center;
+}
+
+
+/* Small labels */
+
+.metric-comparison span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #7f8798;
+
+    font-size: 0.7rem;
+    font-weight: 600;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.07em;
+}
+
+
+/* Values */
+
+.metric-comparison strong {
+    color: #f5f7fb;
+
+    font-size: 1.05rem;
+}
+
+
+/* ADITI value */
+
+.metric-comparison > div:last-child strong {
+    color: #7dd3fc;
+}
+
+
+/* Reduction display */
+
+.metric-reduction {
+    margin-top: 10px;
+
+    color: #6ee7b7;
+
+    font-size: 0.82rem;
+    font-weight: 600;
+
+    text-align: right;
+}
+
+
+/* =========================================================
+   Tablet
+   ========================================================= */
+
+@media (max-width: 850px) {
+
+    .scenario-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =========================================================
+   Mobile
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .scenario-comparison-section {
+        margin-top: 40px;
+    }
+
+    .scenario-comparison-section > h2 {
+        font-size: 1.35rem;
+    }
+
+    .scenario-card {
+        padding: 19px;
+    }
+
+    .metric-comparison {
+        grid-template-columns:
+            1fr 1fr;
+    }
+}
+
+/* =========================================================
+   B16.8 - Complete Comparison Dashboard Layout
+   ========================================================= */
+
+
+/* Main page */
+
+.comparison-dashboard {
+    width: 100%;
+    min-height: 100vh;
+
+    padding: 55px 40px 70px;
+
+    box-sizing: border-box;
+
+    background:
+        radial-gradient(
+            circle at top,
+            rgba(72, 61, 139, 0.14),
+            transparent 35%
+        ),
+        #11131a;
+
+    color: #f4f6fb;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.comparison-header {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto 60px;
+
+    text-align: center;
+}
+
+
+.comparison-header-badge {
+    display: inline-block;
+
+    margin-bottom: 18px;
+    padding: 7px 14px;
+
+    background: rgba(124, 108, 255, 0.1);
+
+    border: 1px solid rgba(124, 108, 255, 0.25);
+    border-radius: 30px;
+
+    color: #a99fff;
+
+    font-size: 0.72rem;
+    font-weight: 700;
+
+    letter-spacing: 0.14em;
+}
+
+
+.comparison-header h1 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-size: clamp(
+        2.2rem,
+        5vw,
+        4rem
+    );
+
+    font-weight: 750;
+
+    letter-spacing: -0.04em;
+}
+
+
+.comparison-header > p {
+    max-width: 700px;
+
+    margin: 20px auto 0;
+
+    color: #9ca3b5;
+
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+
+.scenario-count {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    margin-top: 22px;
+    padding: 9px 15px;
+
+    background: rgba(255, 255, 255, 0.035);
+
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 30px;
+
+    color: #a7adbb;
+
+    font-size: 0.85rem;
+}
+
+
+.scenario-count strong {
+    color: #7dd3fc;
+}
+
+
+/* =========================================================
+   GENERAL SECTIONS
+   ========================================================= */
+
+.overall-comparison-section,
+.comparison-table-section {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto 65px;
+}
+
+
+.section-heading {
+    margin-bottom: 28px;
+
+    text-align: center;
+}
+
+
+.section-heading h2 {
+    margin: 0 0 8px;
+
+    color: #f7f8fc;
+
+    font-size: 1.65rem;
+    font-weight: 700;
+}
+
+
+.section-heading p {
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    color: #858d9f;
+
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   BENCHMARK TABLE
+   ========================================================= */
+
+.comparison-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+
+    background: rgba(21, 24, 34, 0.92);
+
+    border: 1px solid rgba(255, 255, 255, 0.075);
+    border-radius: 16px;
+
+    box-shadow:
+        0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+
+.comparison-table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 650px;
+}
+
+
+.comparison-table th {
+    padding: 17px 20px;
+
+    background: rgba(255, 255, 255, 0.035);
+
+    border-bottom:
+        1px solid rgba(255, 255, 255, 0.08);
+
+    color: #9ba3b5;
+
+    font-size: 0.75rem;
+    font-weight: 700;
+
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+
+    text-align: left;
+}
+
+
+.comparison-table td {
+    padding: 17px 20px;
+
+    border-bottom:
+        1px solid rgba(255, 255, 255, 0.055);
+
+    color: #d7dbe5;
+
+    font-size: 0.9rem;
+}
+
+
+.comparison-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+.comparison-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+
+.comparison-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.025);
+}
+
+
+/* Baseline column */
+
+.comparison-table th:nth-child(2),
+.comparison-table td:nth-child(2) {
+    color: #b7bdca;
+}
+
+
+/* ADITI column */
+
+.comparison-table th:nth-child(3),
+.comparison-table td:nth-child(3) {
+    color: #7dd3fc;
+}
+
+
+/* Reduction column */
+
+.comparison-table th:nth-child(4),
+.comparison-table td:nth-child(4) {
+    color: #6ee7b7;
+}
+
+
+/* =========================================================
+   BENCHMARK NOTE
+   ========================================================= */
+
+.comparison-note {
+    width: calc(100% - 40px);
+    max-width: 1160px;
+
+    margin: 55px auto 0;
+    padding: 18px 20px;
+
+    box-sizing: border-box;
+
+    background: rgba(56, 189, 248, 0.055);
+
+    border: 1px solid rgba(56, 189, 248, 0.14);
+    border-radius: 12px;
+
+    color: #929bad;
+
+    font-size: 0.82rem;
+    line-height: 1.6;
+
+    text-align: center;
+}
+
+
+.comparison-note strong {
+    color: #7dd3fc;
+}
+
+
+/* =========================================================
+   LOADING / ERROR STATE
+   ========================================================= */
+
+.comparison-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 100vh;
+
+    padding: 30px;
+
+    box-sizing: border-box;
+
+    background: #11131a;
+
+    color: #ffffff;
+
+    text-align: center;
+}
+
+
+.comparison-state h2 {
+    margin-bottom: 10px;
+
+    font-size: 2rem;
+}
+
+
+.comparison-state p {
+    color: #9299aa;
+}
+
+
+/* =========================================================
+   EMPTY SCENARIO STATE
+   ========================================================= */
+
+.no-scenarios {
+    padding: 35px;
+
+    background: rgba(255, 255, 255, 0.025);
+
+    border: 1px dashed rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+
+    color: #9299aa;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .comparison-dashboard {
+        padding:
+            45px 25px
+            60px;
+    }
+
+    .comparison-header {
+        margin-bottom: 45px;
+    }
+
+    .overall-comparison-section,
+    .comparison-table-section {
+        margin-bottom: 50px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .comparison-dashboard {
+        padding:
+            35px 15px
+            50px;
+    }
+
+    .comparison-header h1 {
+        font-size: 2.15rem;
+    }
+
+    .comparison-header > p {
+        font-size: 0.9rem;
+    }
+
+    .section-heading h2 {
+        font-size: 1.35rem;
+    }
+
+    .comparison-note {
+        width: 100%;
+    }
+}
+
+
+/* =========================================================
+   B16.9 - Visual Comparison Bars
+   ========================================================= */
+
+.comparison-bars {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+
+    margin: 20px 0 18px;
+}
+
+
+.bar-row {
+    display: grid;
+
+    grid-template-columns:
+        70px 1fr;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+.bar-label {
+    color: #81899b;
+
+    font-size: 0.72rem;
+    font-weight: 600;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.05em;
+}
+
+
+.bar-track {
+    width: 100%;
+    height: 8px;
+
+    background:
+        rgba(255, 255, 255, 0.055);
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+
+.bar-fill {
+    height: 100%;
+
+    border-radius: inherit;
+
+    transition:
+        width 0.6s ease;
+}
+
+
+/* Baseline */
+
+.baseline-bar {
+    background:
+        linear-gradient(
+            90deg,
+            #6b7280,
+            #9ca3af
+        );
+}
+
+
+/* ADITI */
+
+.aditi-bar {
+    background:
+        linear-gradient(
+            90deg,
+            #6366f1,
+            #38bdf8
+        );
+}
+
+
+/* Reduction area */
+
+.reduction-value {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding-top: 15px;
+
+    border-top:
+        1px solid rgba(255, 255, 255, 0.07);
+
+    color: #8d95a6;
+
+    font-size: 0.8rem;
+}
+
+
+.reduction-value span {
+    font-weight: 600;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.06em;
+}
+
+
+.reduction-value strong {
+    padding: 5px 10px;
+
+    background:
+        rgba(52, 211, 153, 0.09);
+
+    border:
+        1px solid rgba(52, 211, 153, 0.18);
+
+    border-radius: 20px;
+
+    color: #6ee7b7;
+
+    font-size: 0.88rem;
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .bar-row {
+        grid-template-columns:
+            62px 1fr;
+    }
+
+    .bar-label {
+        font-size: 0.66rem;
+    }
+}
+
+
+/* =========================================================
+   B16.10 - Compact Expandable Scenario Cards
+   ========================================================= */
+
+.scenario-card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+
+    margin-bottom: 22px;
+}
+
+
+.scenario-card-label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #70798c;
+
+    font-size: 0.68rem;
+    font-weight: 700;
+
+    letter-spacing: 0.12em;
+}
+
+
+.scenario-card-header h3 {
+    margin: 0;
+
+    color: #f5f7fb;
+
+    font-size: 1.2rem;
+}
+
+
+.scenario-status {
+    padding: 5px 9px;
+
+    background:
+        rgba(52, 211, 153, 0.08);
+
+    border:
+        1px solid rgba(52, 211, 153, 0.16);
+
+    border-radius: 20px;
+
+    color: #6ee7b7;
+
+    font-size: 0.68rem;
+    font-weight: 700;
+
+    text-transform: uppercase;
+}
+
+
+/* Quick statistics */
+
+.scenario-quick-stats {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 10px;
+}
+
+
+.quick-stat {
+    padding: 12px;
+
+    background:
+        rgba(255, 255, 255, 0.025);
+
+    border:
+        1px solid rgba(255, 255, 255, 0.055);
+
+    border-radius: 10px;
+}
+
+
+.quick-stat-title {
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: #8b93a4;
+
+    font-size: 0.72rem;
+    font-weight: 650;
+
+    text-align: center;
+}
+
+
+.quick-stat-values {
+    display: grid;
+
+    grid-template-columns:
+        1fr auto 1fr;
+
+    align-items: center;
+
+    gap: 6px;
+}
+
+
+.quick-stat-values > div {
+    text-align: center;
+}
+
+
+.quick-stat-values small {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: #686f80;
+
+    font-size: 0.58rem;
+
+    text-transform: uppercase;
+}
+
+
+.quick-stat-values strong {
+    color: #c8ceda;
+
+    font-size: 0.85rem;
+}
+
+
+.quick-stat-values > div:last-child strong {
+    color: #7dd3fc;
+}
+
+
+.quick-stat-arrow {
+    color: #555e70;
+
+    font-size: 0.8rem;
+}
+
+
+/* Expand button */
+
+.scenario-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+
+    margin-top: 18px;
+    padding: 11px 14px;
+
+    background:
+        rgba(124, 108, 255, 0.055);
+
+    border:
+        1px solid rgba(124, 108, 255, 0.13);
+
+    border-radius: 9px;
+
+    color: #a9a2ff;
+
+    font-size: 0.78rem;
+    font-weight: 650;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+.scenario-toggle:hover {
+    background:
+        rgba(124, 108, 255, 0.1);
+
+    border-color:
+        rgba(124, 108, 255, 0.25);
+}
+
+
+.scenario-toggle span {
+    font-size: 0.65rem;
+}
+
+
+/* Expanded content */
+
+.scenario-details {
+    margin-top: 18px;
+    padding-top: 18px;
+
+    border-top:
+        1px solid rgba(255, 255, 255, 0.06);
+}
+
+
+.scenario-card-expanded {
+    border-color:
+        rgba(124, 108, 255, 0.25);
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .scenario-quick-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-stat-values {
+        grid-template-columns:
+            1fr auto 1fr;
+    }
+}
+
+/* =========================================================
+   B16.11 - Export Comparison
+   ========================================================= */
+
+.comparison-actions {
+    display: flex;
+    justify-content: center;
+
+    margin-top: 22px;
+}
+
+
+.export-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    padding: 11px 18px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #6d5dfc,
+            #4f8df7
+        );
+
+    border: none;
+    border-radius: 10px;
+
+    color: #ffffff;
+
+    font-size: 0.82rem;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 8px 22px
+        rgba(79, 141, 247, 0.18);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        opacity 0.2s ease;
+}
+
+
+.export-button:hover:not(:disabled) {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 11px 28px
+        rgba(79, 141, 247, 0.28);
+}
+
+
+.export-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+
+.export-icon {
+    font-size: 1rem;
+}
+
+
+.export-message {
+    width: fit-content;
+
+    margin: 12px auto 0;
+    padding: 7px 12px;
+
+    background:
+        rgba(52, 211, 153, 0.07);
+
+    border:
+        1px solid rgba(52, 211, 153, 0.14);
+
+    border-radius: 8px;
+
+    color: #6ee7b7;
+
+    font-size: 0.75rem;
+}
