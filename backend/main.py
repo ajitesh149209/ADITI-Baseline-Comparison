@@ -1,3 +1,4 @@
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -45,6 +46,7 @@ comparison_exporter = (
     ComparisonExporter()
 )
 
+
 # ---------------------------------------------------------
 # CORS
 # ---------------------------------------------------------
@@ -56,6 +58,7 @@ app.add_middleware(
         "http://127.0.0.1:5173",
         "http://localhost:5174",
         "http://127.0.0.1:5174",
+        "https://aditi-baseline-comparison.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
@@ -124,6 +127,7 @@ def get_baseline_benchmark_summary():
     )
 
     return summary
+
 
 # ---------------------------------------------------------
 # Baseline vs ADITI Comparison
